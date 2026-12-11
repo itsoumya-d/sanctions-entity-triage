@@ -1,0 +1,21 @@
+{
+  "jurisdiction": "uk",
+  "regime": "UK Sanctions List (FCDO / OFSI)",
+  "checked_on": "2026-12-11",
+  "rules": [
+    {
+      "id": "uk_sanctions_exact_or_translit",
+      "description": "Escalate strong name or transliteration match when secondary DOB or country aligns or is absent.",
+      "escalate_similarity_floor": 0.82,
+      "review_similarity_floor": 0.62,
+      "decision_memory_ttl_days": 90,
+      "source_url": "https://www.gov.uk/guidance/the-uk-sanctions-list"
+    },
+    {
+      "id": "uk_secondary_dob_contradiction",
+      "description": "Suppress common-name false positives when verified birth year differs by >= 5 years and name match is below exact threshold.",
+      "dob_mismatch_suppression_gap_years": 5,
+      "source_url": "https://www.gov.uk/guidance/the-uk-sanctions-list"
+    }
+  ]
+}

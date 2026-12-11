@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "updated_on": "2026-12-11",
+  "packs": {
+    "uk": {
+      "path": "packs/uk/rules.json",
+      "regime": "UK Sanctions List (FCDO / OFSI)",
+      "source_url": "https://www.gov.uk/guidance/the-uk-sanctions-list",
+      "checked_on": "2026-12-11"
+    },
+    "us": {
+      "path": "packs/us/rules.json",
+      "regime": "OFAC Specially Designated Nationals (SDN)",
+      "source_url": "https://sanctionslist.ofac.treas.gov/",
+      "checked_on": "2026-12-11"
+    }
+  }
+}
