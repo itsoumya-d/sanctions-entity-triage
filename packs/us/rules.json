@@ -1,0 +1,21 @@
+{
+  "jurisdiction": "us",
+  "regime": "OFAC Specially Designated Nationals (SDN)",
+  "checked_on": "2026-12-11",
+  "rules": [
+    {
+      "id": "ofac_sdn_strict_threshold",
+      "description": "OFAC SDN strict-liability screening escalates matches at or above 0.80 normalized similarity unless contradicted on secondary IDs.",
+      "escalate_similarity_floor": 0.80,
+      "review_similarity_floor": 0.60,
+      "decision_memory_ttl_days": 60,
+      "source_url": "https://sanctionslist.ofac.treas.gov/"
+    },
+    {
+      "id": "ofac_secondary_dob_contradiction",
+      "description": "Suppress false positives where DOB differs by >= 6 years and country does not align.",
+      "dob_mismatch_suppression_gap_years": 6,
+      "source_url": "https://sanctionslist.ofac.treas.gov/"
+    }
+  ]
+}
